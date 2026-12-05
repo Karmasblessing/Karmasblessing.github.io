@@ -1,0 +1,2 @@
+# lets GitHub Pages serve the .well-known folder that links the Android app to this site
+include: [".well-known"]

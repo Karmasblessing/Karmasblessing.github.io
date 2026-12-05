@@ -1,0 +1,36 @@
+{
+ "name": "Pantry Cookbooks",
+ "short_name": "Cookbooks",
+ "id": "./",
+ "lang": "en",
+ "dir": "ltr",
+ "categories": [
+  "food",
+  "lifestyle"
+ ],
+ "description": "Twelve cookbooks built from one real pantry, with a meal planner, calorie counts, cook mode, and every recipe in English, Spanish, and French.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#17151B",
+ "theme_color": "#2A0F5C",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
