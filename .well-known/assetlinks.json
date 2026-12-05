@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.karmasblessing.twa",
+        "sha256_cert_fingerprints": ["BC:D9:48:B6:41:EB:51:08:F2:0D:BB:FC:8F:9F:CA:9C:6E:C1:21:D3:22:4D:41:9C:49:FF:3F:FF:54:6A:D5:90"]
+      }
+    }]
