@@ -1,6 +1,6 @@
 # Pantry Cookbooks
 
-Fifteen cookbooks with 515 recipes, as an installable app with a meal planner, calorie counts, cook mode, and English, Spanish, and French (the three newest books are in English for now).
+Fifteen cookbooks with 514 recipes, as an installable app with a meal planner, calorie counts, cook mode, and English, Spanish, and French (the three newest books are in English for now).
 
 Live at https://karmasblessing.github.io
 
